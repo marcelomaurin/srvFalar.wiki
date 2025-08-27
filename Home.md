@@ -1,11 +1,11 @@
 📖 srvfalar – Speech Synthesis Service
 📌 Índice
 
-[🇧🇷 Português](https://github.com/marcelomaurin/srvFalar/wiki/Home/_edit#-portugu%C3%AAs)
+[🇧🇷 Português](https://github.com/marcelomaurin/srvFalar/wiki/Home/)
 
-[🇬🇧 English](https://github.com/marcelomaurin/srvFalar/wiki/Home/_edit#-english)
+[🇬🇧 English](https://github.com/marcelomaurin/srvFalar/wiki/Home/)
 
-[🇪🇸 Español](https://github.com/marcelomaurin/srvFalar/wiki/Home/_edit#-espa%C3%B1ol)
+[🇪🇸 Español](https://github.com/marcelomaurin/srvFalar/wiki/Home/)
 
 🇧🇷 Português
 🎯 Objetivo
